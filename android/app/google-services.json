@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "168452682002",
+    "project_id": "biznest-sanj",
+    "storage_bucket": "biznest-sanj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168452682002:android:a8f9388cd96d15dd0c83cb",
+        "android_client_info": {
+          "package_name": "com.example.biznest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "168452682002-vln9de5dqug0veplbluru4jvseb7u6f9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.biznest",
+            "certificate_hash": "90564fd9ecd25c2d3693959bcc27ba22eedc2809"
+          }
+        },
+        {
+          "client_id": "168452682002-jq1frgjt81883r5pgio6n6c86glvofi6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkD0nBAesoyD8lsl-PvNUHYoKXepOiEKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "168452682002-jq1frgjt81883r5pgio6n6c86glvofi6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "168452682002-iiujbuf6svrjol8f7aq9e49vhlqrsftu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.biznest"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
